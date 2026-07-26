@@ -4,7 +4,7 @@ Hi, I'm **Mohammed Gouse**.
 
 🎓 Computer Science & Engineering graduate with a strong foundation in Java and backend development.
 
-💻 Passionate about building Java applications using Core Java, JDBC, Hibernate ORM, JPA, MySQL, and Spring technologies.
+💻 Passionate about building Java backend applications using Core Java, JDBC, Hibernate ORM, JPA, MySQL, and Spring technologies.
 
 🚀 Currently enhancing my skills in Spring Boot, Spring Data JPA, and REST API development while building hands-on backend projects.
 
