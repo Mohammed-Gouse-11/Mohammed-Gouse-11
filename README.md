@@ -1,5 +1,14 @@
-# 💫 About Me:
-Hi, I'm Mohammed Gouse 👋<br>🎓 BE in Computer Science & Engineering (CSE) graduate with a strong academic record (8.5 CGPA).<br>💻 Java Full Stack Developer Intern passionate about building scalable web applications and solving real-world problems through technology.
+## 👋 About Me
+
+Hi, I'm **Mohammed Gouse**.
+
+🎓 Computer Science & Engineering graduate with a strong foundation in Java and backend development.
+
+💻 Passionate about building Java applications using Core Java, JDBC, Hibernate ORM, JPA, MySQL, and Spring technologies.
+
+🚀 Currently enhancing my skills in Spring Boot, Spring Data JPA, and REST API development while building hands-on backend projects.
+
+🎯 Seeking opportunities as a Java Backend or Full Stack Developer where I can contribute, learn, and grow as a software engineer.
 
 
 ## 🌐 Socials:
